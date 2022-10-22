@@ -30,14 +30,14 @@ You can reset the binds to the game's defaults by going to File>Reset and click 
 
 ## Persistence:
 
-Custom binds you've made can be saved to disk using the Save Menu. Type in the name you wish to save the configuration as, and click confirm.
-Loading and Deleting are done the same way in their respective menus, albeit with different functionalities implied by their names (load and delete configurations).
+Custom binds you've made can be saved to disk using the Save Menu. Type in the name you wish to save the configuration as, and click save.
+Loading and Deleting are done the same way in their respective menus, albeit with different functionalities implied by their names (load and delete configurations). 
 
-<img src=https://user-images.githubusercontent.com/63656305/196672980-7e19e2ea-554b-41a0-a28d-2c865931dd51.png width=60% height=60%>
+<img src=https://user-images.githubusercontent.com/63656305/197348496-340b8734-69a3-4dc7-8a1d-0e78885c61c2.png width=60% height=60%>
 
-Configurations are saved as Ini Files in the `Save/` folder.
+Configurations are saved as Ini Files in the `Saves/` folder.
 
-_**Search and Configuration Selection functionalities are currently not implemented, so you must manually type in the configuration name and click confirm.**_
+_**As of version 0.5.3-alpha, searching and configuration selection are now supported.**_
 
 
 
